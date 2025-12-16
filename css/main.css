@@ -1,0 +1,116 @@
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+.carousel-inner::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1;
+} 
+.carousel-item{
+    height: 100vh;
+    min-height: 300px;
+}
+.carousel-item img{
+    height: 100vh;
+    object-fit: cover;
+}
+.carousel-caption{
+    bottom: 220px;
+    z-index: 2;
+}
+.carousel-caption p{
+    width: 60%;
+    margin: auto;
+    color: #ccc;
+    line-height: 1.9;
+}
+.about{
+    background-color: #EEF9FD;
+}
+.about .text h3{
+        font-size: 35px;
+}
+.about .text p{
+        width: 80%;
+    line-height: 1.9;
+}
+
+.services{
+    background-color: #EEF9FD;
+}
+.services .card{
+    box-shadow: 0 6px 20px rgba(173, 216, 230, 0.6);
+}
+.main-text h3{
+    font-size: 35px;
+}
+.main-text p{
+    width: 100%;
+}
+
+@media(min-width:991px){
+    .main-text p{
+        width: 20%;
+        margin: 0 auto;
+    }
+}
+
+
+.our-projects{
+    background-color: #EEF9FD;
+}
+.our-projects .image {
+    border: 15px solid white;
+}
+.our-projects .image img{
+    width: 400px;
+}
+.our-projects .card{
+    box-shadow: 0 6px 20px rgba(173, 216, 230, 0.6);
+    
+}
+.our-team{
+    background-color: #EEF9FD;
+}
+.our-team .box{
+    box-shadow: 0 6px 20px rgba(173, 216, 230, 0.6);
+}
+.our-team .box .info-box  img{
+    border-radius: 50%;
+}
+.contact-us{
+    background-color: #EEF9FD;
+}
+
+form input{
+    outline: none;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    /* background-color: #eee; */
+}
+.footer{
+    background-color: #252525;
+}
+
+@media(max-width:767px){
+    .carousel-caption{
+        bottom: 125px;
+    }
+    .carousel-caption h5{
+        font-size: 17px;
+    }
+    .carousel-caption p{
+        width: 100%;
+        line-height: 1.6;
+        font-size: 12px;
+    }
+    .carousel-caption a{
+        padding: 10px 15px;
+    }
+}
